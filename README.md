@@ -65,16 +65,17 @@ Post-intervention data will be analyzed in **R** (`tidyverse`, `gtsummary`, `ggp
 ### 1. Intervention & Classroom Observation
 | Visual Scaffolding Session | Classroom Observation (Part 1) | Classroom Observation (Part 2) |
 | :---: | :---: | :---: |
-| ![Intervention](experimental%20gallery/Intervention_period.jpeg) | ![Observation 1](experimental%20gallery/Observation_period_01.jpeg) | ![Observation 2](experimental%20gallery/Observation_period_02.jpeg) |
+| ![Intervention](Experimental_gallery/Intervention_period.jpeg) | ![Observation 1](Experimental_gallery/Observation_period_01.jpeg) | ![Observation 2](Experimental_gallery/Observation_period_02.jpeg) |
 
-* **Raw Observation Tally Sheet:** ![Raw Tally](experimental%20gallery/Observation_raw_data.jpeg)
+* **Raw Observation Tally Sheet:** ![Raw Tally](Experimental_gallery/Observation_raw_data.jpeg)
 
 ### 2. Post-Test Administration & Student Work Samples
 | Post-Test Exam Session | Student Script Sample 1 | Student Script Sample 2 | Student Script Sample 3 |
 | :---: | :---: | :---: | :---: |
-| ![Post-Test Exam](experimental%20gallery/Post_test_exam.jpeg) | ![Script 1](experimental%20gallery/Post_test.1.jpeg) | ![Script 2](experimental%20gallery/Post_test.2.jpeg) | ![Script 3](experimental%20gallery/Post_test.3.jpeg) |
+| ![Post-Test Exam](Experimental_gallery/Post_test_exam.jpeg) | ![Script 1](Experimental_gallery/Post_test.1.jpeg) | ![Script 2](Experimental_gallery/Post_test.2.jpeg) | ![Script 3](Experimental_gallery/Post_test.3.jpeg) |
 
 ### 3. Student Motivation & Recognition
-* **Prize Giving & Celebration:** ![Prize Giving](experimental%20gallery/Prize_giving.jpeg)
+* **Prize Giving & Celebration:** ![Prize Giving](Experimental_gallery/Prize_giving.jpeg)
+
 **Principal Investigator:** E. M. Noman  
 *Assistant Teacher, Asadpur Government Primary School, Khaliajuri, Netrokona, Bangladesh*
