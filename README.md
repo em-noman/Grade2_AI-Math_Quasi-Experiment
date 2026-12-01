@@ -60,5 +60,22 @@ Post-intervention data will be analyzed in **R** (`tidyverse`, `gtsummary`, `ggp
 3. **Logistic Regression:** Assessing predictors of peer discussion and classroom engagement.
 
 ---
+## 📸 Classroom Artifacts & Field Gallery
+
+### 1. Intervention & Classroom Observation
+| Visual Scaffolding Session | Classroom Observation (Part 1) | Classroom Observation (Part 2) |
+| :---: | :---: | :---: |
+| ![Intervention](gallery/Intervention_period.jpg) | ![Observation 1](gallery/Observation_period_01.jpg) | ![Observation 2](gallery/Observation_period_02.jpg) |
+
+* **Raw Observation Tally Sheet:** ![Raw Tally](gallery/Observation_raw_data.jpg)
+
+### 2. Post-Test Administration & Student Work Samples
+| Post-Test Exam Session | Student Script Sample 1 | Student Script Sample 2 | Student Script Sample 3 |
+| :---: | :---: | :---: | :---: |
+| ![Post-Test Exam](gallery/Post_test_exam.jpg) | ![Script 1](gallery/Post_test.1.jpg) | ![Script 2](gallery/Post_test.2.jpg) | ![Script 3](gallery/Post_test.3.jpg) |
+
+### 3. Student Motivation & Recognition
+* **Prize Giving & Celebration:** ![Prize Giving](gallery/Prize_giving.jpg)
+
 **Principal Investigator:** E. M. Noman  
 *Assistant Teacher, Asadpur Government Primary School, Khaliajuri, Netrokona, Bangladesh*
