@@ -107,7 +107,7 @@ plot_semantic_cliff <- ggplot(df_long, aes(x = Problem_Type, y = Accuracy_Pct, f
   )
 
 print(plot_semantic_cliff)
-ggsave("Figures/Graph/Graph1_Semantic_Cliff_Baseline.png", plot = plot_semantic_cliff, width = 8, height = 5.5, dpi = 300)
+ggsave("Figures/Graph/Graph1_Baseline_diagnostic.png", plot = plot_semantic_cliff, width = 9, height = 5.5, dpi = 300)
 
 
 
