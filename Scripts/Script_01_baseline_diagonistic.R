@@ -91,8 +91,8 @@ plot_semantic_cliff <- ggplot(df_long, aes(x = Problem_Type, y = Accuracy_Pct, f
   scale_fill_manual(values = c("#2b5c8f", "#e67e22", "#c0392b")) +
   scale_y_continuous(limits = c(0, 118), breaks = seq(0, 100, 20)) +
   labs(
-    title = "Baseline Diagnostic: The Semantic-to-Symbolic Gap in Grade 2 Subtraction",
-    subtitle = "Mean accuracy (%) drops by 46.7% on complex word problems (t = 6.11, p < 0.0001; n = 18)",
+    title = "Baseline Diagnostic: Differences in Grade 2 Students' Subtraction Accuracy Across Task Formats",
+    subtitle = "Mean accuracy (%) drops by 46.7 percentage points on complex word problems (t = 6.11, p < 0.0001; n = 18)",
     x = "Subtraction Task Domain",
     y = "Mean Accuracy (%)",
     caption = "Note: Error bars represent +/- 1 SE. Dots represent individual students (Asadpur Govt. Primary School)."
